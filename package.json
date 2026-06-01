@@ -1,0 +1,13 @@
+{
+  "name": "zakshin-tool-network",
+  "version": "1.0.0",
+  "description": "Network utility API for Vercel",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "vercel dev"
+  }
+}
